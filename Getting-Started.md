@@ -10,6 +10,7 @@ From File|New|Other, select *Delphi Projects|Delphi Files* and *DUnitX Unit*
 
 ## Understanding the test unit
 
+A [[TextFixture]] identifies your test object. Each test object needs [[Setup]] and [[Teardown]] methods, as well as [[Test]] methods with [[TestCase]] specifications.  It can also have [[SetupFixture]] and [[TeardownFixture]] methods, which **(Needs editing)**
 
     unit Unit1;
 
@@ -38,3 +39,9 @@ From File|New|Other, select *Delphi Projects|Delphi Files* and *DUnitX Unit*
       end;
 
     implementation
+
+Each test object should be registered in the init section of the unit.
+
+    initialization
+      TDUnitX.RegisterTestFixture(TMyTestObject);
+    end.
