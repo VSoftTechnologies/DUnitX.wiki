@@ -1,0 +1,1 @@
+Methods marked with the [Test] attribute will be automagically added to the test run.  Methods that take parameters will need a [[TestCase]] attribute as well, to specify the arguments.
