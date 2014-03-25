@@ -1,3 +1,3 @@
 Welcome to the DUnitX wiki!
 
-[Getting_started]
+[[Getting Started]]
