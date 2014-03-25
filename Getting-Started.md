@@ -10,31 +10,31 @@ From File|New|Other, select *Delphi Projects|Delphi Files* and *DUnitX Unit*
 
 ## Understanding the test unit
 
-`unit Unit1;
 
-interface
-uses
-  DUnitX.TestFramework;
+    unit Unit1;
 
-type
+    interface
+    uses
+      DUnitX.TestFramework;
 
-  [TestFixture]
-  TMyTestObject = class(TObject)
-  public
-    [Setup]
-    procedure Setup;
-    [TearDown]
-    procedure TearDown;
-    // Sample Methods
-    // Simple single Test
-    [Test]
-    procedure Test1;
-    // Test with TestCase Atribute to supply parameters.
-    [Test]
-    [TestCase('TestA','1,2')]
-    [TestCase('TestB','3,4')]
-    procedure Test2(const AValue1 : Integer;const AValue2 : Integer);
-  end;
+    type
 
-implementation
-`
+      [TestFixture]
+      TMyTestObject = class(TObject)
+      public
+        [Setup]
+        procedure Setup;
+        [TearDown]
+        procedure TearDown;
+        // Sample Methods
+        // Simple single Test
+        [Test]
+        procedure Test1;
+        // Test with TestCase Atribute to supply parameters.
+        [Test]
+        [TestCase('TestA','1,2')]
+        [TestCase('TestB','3,4')]
+        procedure Test2(const AValue1 : Integer;const AValue2 : Integer);
+      end;
+
+    implementation
