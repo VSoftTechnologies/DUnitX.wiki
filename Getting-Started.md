@@ -11,7 +11,7 @@ From File|New|Other, select *Delphi Projects|Delphi Files* and *DUnitX Unit*
 
 ## Understanding the test unit
 
-A [[TestFixture]] identifies your test object. Each test object needs [[Setup]] and [[Teardown]] methods, as well as [[Test]] methods with [[TestCase]] specifications.  It can also have [[SetupFixture]] and [[TeardownFixture]] methods, which **(Needs editing)**
+DUnitX uses Attributes and RTTI to identify and instrument a test.  A [[TestFixture]] identifies your test object. Each test object needs [[Setup]] and [[Teardown]] methods, as well as [[Test]] methods with [[TestCase]] specifications.  It can also have [[SetupFixture]] and [[TeardownFixture]] methods, which **(Needs editing)**
 
     unit Unit1;
 
