@@ -1,6 +1,7 @@
-This assumes you have already installed the DUnitX Wizard.
+This assumes you have already [[installed the DUnitX Wizard|Wizard Installation]] from the DUnitX source code.
 
 ## Creating your first test
+You need a test project, and one or more test units.
 
 ### Creating a test project
 From File|New|Other, select *Delphi Projects* and *DUnitX Project*
@@ -10,7 +11,7 @@ From File|New|Other, select *Delphi Projects|Delphi Files* and *DUnitX Unit*
 
 ## Understanding the test unit
 
-A [[TextFixture]] identifies your test object. Each test object needs [[Setup]] and [[Teardown]] methods, as well as [[Test]] methods with [[TestCase]] specifications.  It can also have [[SetupFixture]] and [[TeardownFixture]] methods, which **(Needs editing)**
+A [[TestFixture]] identifies your test object. Each test object needs [[Setup]] and [[Teardown]] methods, as well as [[Test]] methods with [[TestCase]] specifications.  It can also have [[SetupFixture]] and [[TeardownFixture]] methods, which **(Needs editing)**
 
     unit Unit1;
 
