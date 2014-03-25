@@ -40,7 +40,7 @@ A [[TextFixture]] identifies your test object. Each test object needs [[Setup]] 
 
     implementation
 
-Each test object should be registered in the init section of the unit.
+Each [[test fixture|TestFixture]] should be registered in the init section of the unit.
 
     initialization
       TDUnitX.RegisterTestFixture(TMyTestObject);
