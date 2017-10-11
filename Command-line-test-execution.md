@@ -15,9 +15,10 @@ Example usage :
     MyTestProj.exe -exit:continue
 
 
-**All available options:**
-`--options:value or -opt:value  - Options File`
-`--hidebanner or -b             - Hide the License Banner`
+**All available options:**  
+`--options:value or -opt:value  - Options File`  
+`--hidebanner or -b             - Hide the License Banner`  
+
 
 --xmlfile:value or -xml:value  - XML output file path
 --runlist:value or -rl:value   - Specify the name of a file which lists the tests to run.
