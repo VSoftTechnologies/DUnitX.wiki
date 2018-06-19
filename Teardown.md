@@ -2,6 +2,8 @@ A method with the **TearDown** attribute is run after each test in the test fixt
 
 **Note:** _If more than one method is decorated with this attribute the first method found will be executed (not recommended!)._
 
+### Examples
+
 ```
 [TestFixture]
 TTestSomething = class
