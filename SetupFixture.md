@@ -1,10 +1,12 @@
-The SetupFixture method is run once (before any tests in the same class are run). It can be any method which is decorated with the [SetupFixture] attribute.
+A method marked with the SetupFixture attribute will be run once before any tests in the fixture class are run.  
+**Note:** If more than one method is decorated with this attribute the first method found will be executed (not recommended!).
 
+### Examples
 ```
-type
-  TTestSomething = class
+[TestFixture]
+TMyTestFixture = class
   [SetupFixture]
-   procedure SetupFixture;
+  procedure SetupFixture;
   [Test]
   procedure Test_That_Something_Works;
 ...
