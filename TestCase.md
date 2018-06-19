@@ -2,7 +2,7 @@ The **TestCase** attribute allows you to pass values to a test function.
 
 It supports a _name_, a _values_ and an optional _separator_ parameter. By default the separator is `','`.
 
-Each _value_ is coerced from a string to the type the test method expects. See [[Utils.pas|https://github.com/VSoftTechnologies/DUnitX/blob/master/DUnitX.Utils.pas]] `TValueHelper` for conversion extensions.
+Each _value_ is coerced from a string to the type the test method expects. See [[Utils.pas|https://github.com/VSoftTechnologies/DUnitX/blob/master/DUnitX.Utils.pas]] for conversion functions.
 
 ## Example
     [Test]  
