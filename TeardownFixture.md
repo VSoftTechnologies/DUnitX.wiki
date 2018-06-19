@@ -1,10 +1,14 @@
-The TearDownFixture method is run once (after all tests in the same class have run). It can be any method which is decorated with the [TearDownFixture] attribute.
+A method marked with the **TearDownFixture** attribute will be run after all tests in the test fixture have executed.  
+
+**Note:** _If more than one method is decorated with this attribute the first method found will be executed (not recommended!)._
+
+### Examples
 
 ```
-type
-  TTestSomething = class
+[TestFixture]
+TTestSomething = class
   [TearDownFixture]
-   procedure TearDownFixture;
+  procedure TearDownFixture;
   [Test]
   procedure Test_That_Something_Works;
 ...
